@@ -1,4 +1,4 @@
-# Spring Boot Web
+## Java Web Application using Servlets, JSP & Embedded Tomcat
 
 We can build Web Applications in Java using `Servlets`. 
 
@@ -17,6 +17,16 @@ As tomcat server runs in Servlet container, it will understand only Servlet, so 
 
 ### Running Tomcat 
 
+In Spring Boot, embedded Tomcat is auto-configured by the framework, so manual server setup is not required. In a plain Servlet-based project, Tomcat must be configured and started explicitly.
+
+So you must explicitly:
+* Create the Tomcat instance
+* Define context
+* Register servlets
+* Map URLs
+* Start and keep the server alive
+  
+### How to set it up
 * Class should extend `HttpServlet` to use `service` method which is responsible for handling client requests
 * Tomcat.start() starts the server but to keep it running use await()
     ```
